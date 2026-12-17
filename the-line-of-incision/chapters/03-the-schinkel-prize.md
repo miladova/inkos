@@ -4,6 +4,8 @@
 
 *Sunday, March 14, 1943*
 
+![Plate III](../illustrations/ch03.jpg)
+
 Three mornings later, the church bells of St. Wojciech’s on ulica Wolska rang ten hollow, flat notes into a sky the color of wet slate, and Sylwia boiled a pair of long Kocher forceps to drag a yard of dried gauze out of Ludwig Schoeler’s liver.
 
 It was the worst part of any Mikulicz pack. If you left the tamponade in too long, it turned into a breeding rope for abscess and sepsis; if you pulled it too early or too dry, you tore the fragile fibrin clots straight off the hepatic veins and killed the patient on his own mattress. There was no ether left to spare for a dressing change. There was only warm sterile saline, a steady wrist, and whatever stayed quiet behind a man’s teeth.

@@ -4,6 +4,8 @@
 
 *Monday–Tuesday, April 19–20, 1943*
 
+![Plate VII](../illustrations/ch07.jpg)
+
 The morning the ghetto began to burn broke unseasonably warm, dazzling, and washed the clear bright blue of a postcard.
 
 In the courtyard of Szpital Wolski, the chestnut buds had split overnight into tiny folded pale-green hands; along the low brick fence bordering the mortuary garden, two lilac bushes showed hard purple tips swollen with sap. Sylwia had slept five hours on the duty-room cot with the blackout blind unhooked by half an inch, exhausted after a quiet, tense week spent juggling the re-inked catgut voucher—*Kriminalrat* Wendt’s clerk had indeed appeared on Tuesday morning, flipped sourly through the altered March ledger, failed to untangle the extra *Wehrmacht* crate dump, and vanished without asking a single question—and waiting desperately for word from Żegota.

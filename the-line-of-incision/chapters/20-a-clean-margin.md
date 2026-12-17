@@ -4,6 +4,8 @@
 
 *November 13 – Friday, December 24, 1943*
 
+![Plate XX](../illustrations/ch20.jpg)
+
 Before she was allowed to break, she had to tie off a boy’s artery.
 
 That was what kept her standing through the first three hours after Odolany. Behind a shuttered shoemaker’s cellar two blocks north of ulica Górczewska, by the jumping yellow flame of two paraffin lanterns, Sylwia knelt stiff-backed and mute over a scarred plank table while Bronek and Wacek pinned twenty-year-old Antek’s trembling shoulders flat and Piotr poured cautious drops of stolen ether onto a folded cotton handkerchief. Using a spare set of boiled catgut and two hemostats from Szpak’s emergency aid box, she isolated the jagged torn lateral branch of the superficial femoral artery, doubly ligated both bleeding ends, packed the thigh tunnel cleanly with Rivanol gauze, and loosened the Esmarch tourniquet. Pink warmth crept slowly back down to Antek’s bruised cold toes. The boy was pale as chalk and shivering violently, yet his radial pulse steadied at ninety-six. He would keep his leg. He would live.

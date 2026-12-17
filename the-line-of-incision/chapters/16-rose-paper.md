@@ -10,6 +10,8 @@
 
 *Thursday–Friday, October 21–22, 1943*
 
+![Plate XVI](../illustrations/ch16.jpg)
+
 By the third week of October, autumn had stripped the chestnut tree inside Szpital Wolski’s courtyard down to bare black iron ribs, and a new color had begun appearing on every wet brick corner in Warsaw.
 
 Rose pink.

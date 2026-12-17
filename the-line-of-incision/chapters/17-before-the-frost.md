@@ -4,6 +4,8 @@
 
 *Tuesday–Thursday, November 9–11, 1943*
 
+![Plate XVII](../illustrations/ch17.jpg)
+
 Eighteen days passed between the morning the black Mercedes swallowed Antoni Zaręba and the morning the sleet began to stick to the mortar.
 
 They were eighteen days of suspended drowning.

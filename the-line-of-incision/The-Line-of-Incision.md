@@ -1,6 +1,6 @@
 # The Line of Incision
 
-*A Novel of Occupied Warsaw*
+*A Novel of Occupied Warsaw — Illustrated Edition*
 
 ---
 
@@ -55,6 +55,8 @@ This is a work of adult historical fiction set in German-occupied Warsaw in 1943
 #### The Third Table
 
 *Thursday, March 11, 1943*
+
+![Plate I](illustrations/ch01.jpg)
 
 The fourth finger of Jan Kaczmarek’s left hand hung by a shred of tendon and half a thumbnail’s width of blackened skin, and the Scialytic lamp overhead kept dropping to the color of weak tea every time the municipal generator coughed on its coal-dust ration.
 
@@ -429,6 +431,8 @@ Sylwia kept walking. She turned toward the dark stone stairs to the third floor�
 #### The Name on the Margin
 
 *Friday, March 12, 1943*
+
+![Plate II](illustrations/ch02.jpg)
 
 By five in the morning the sleet had thinned to a gray drizzle that smelled of wet coal clinkers and rotting lime.
 
@@ -836,6 +840,8 @@ Piotr’s dark eyes sharpened instantly. “Brenner’s briefcase?”
 
 *Sunday, March 14, 1943*
 
+![Plate III](illustrations/ch03.jpg)
+
 Three mornings later, the church bells of St. Wojciech’s on ulica Wolska rang ten hollow, flat notes into a sky the color of wet slate, and Sylwia boiled a pair of long Kocher forceps to drag a yard of dried gauze out of Ludwig Schoeler’s liver.
 
 It was the worst part of any Mikulicz pack. If you left the tamponade in too long, it turned into a breeding rope for abscess and sepsis; if you pulled it too early or too dry, you tore the fragile fibrin clots straight off the hepatic veins and killed the patient on his own mattress. There was no ether left to spare for a dressing change. There was only warm sterile saline, a steady wrist, and whatever stayed quiet behind a man’s teeth.
@@ -1120,6 +1126,8 @@ She pulled her wool coat back over her shoulders, picked up the small string bag
 
 *Thursday, March 18, 1943*
 
+![Plate IV](illustrations/ch04.jpg)
+
 By the seventh afternoon, the March wind had swung west, hauling damp river fog across Wola and turning the red bricks of Szpital Wolski black along the mortar lines.
 
 Sylwia stood inside the narrow duty room behind Theater One, squinting at the faint column of pencil numbers in her surgical notebook while a single dim bulb hummed above her head. Earlier that morning she had drawn the second third of the Mikulicz pack out of Ludwig Schoeler’s flank. It had gone easier than Sunday—less crust, only a thin stain of straw-colored serum—and his afternoon temperature had finally dropped to thirty-seven point three. The *Stabsarzt* was due back from Six August Street sometime over the weekend to check the Bülau drain and decide when to haul him out.
@@ -1382,6 +1390,8 @@ Sylwia pulled the door open, brushed straight past a stammering, pale *Obergefre
 
 *Friday, March 26, 1943*
 
+![Plate V](illustrations/ch05.jpg)
+
 At five in the morning, the courtyard behind the boiler house smelled of wet coke, damp bleach, and the sour scorched steam of fifty boiled sheets.
 
 Sylwia stood inside the narrow coal shed holding a shielded pocket lamp angled toward the floor while Jurek Zieliński pulled a threadbare railwayman’s wool jacket slowly over his left shoulder. He was thinner and paler than he had been on March eleventh—six nights spent crouched beneath the low rafters above Staszek’s boiler room, ever since they had forged his discharge paper *against medical advice* the morning after *Scharführer* Krug’s visit, had bleached the last of the winter wind out of his cheeks. Still, when he rotated his shoulder half an inch to button the frayed lapel, he barely winced.
@@ -1591,6 +1601,8 @@ She lifted one small sealed white box of Bayer *Eleudron*, dropped it into the d
 #### The Second Accounting
 
 *Thursday, April 8, 1943*
+
+![Plate VI](illustrations/ch06.jpg)
 
 By the second week of April, the chestnut tree inside the courtyard of Szpital Wolski had pushed out a row of sticky pale-green buds, though the wind blowing off ulica Wolska still tasted of wet lime and cold coal smoke.
 
@@ -1818,6 +1830,8 @@ Slowly, Sylwia reached out, lifted the cardboard box of Bayer tablets, tucked it
 
 *Monday–Tuesday, April 19–20, 1943*
 
+![Plate VII](illustrations/ch07.jpg)
+
 The morning the ghetto began to burn broke unseasonably warm, dazzling, and washed the clear bright blue of a postcard.
 
 In the courtyard of Szpital Wolski, the chestnut buds had split overnight into tiny folded pale-green hands; along the low brick fence bordering the mortuary garden, two lilac bushes showed hard purple tips swollen with sap. Sylwia had slept five hours on the duty-room cot with the blackout blind unhooked by half an inch, exhausted after a quiet, tense week spent juggling the re-inked catgut voucher—*Kriminalrat* Wendt’s clerk had indeed appeared on Tuesday morning, flipped sourly through the altered March ledger, failed to untangle the extra *Wehrmacht* crate dump, and vanished without asking a single question—and waiting desperately for word from Żegota.
@@ -2031,6 +2045,8 @@ Up above the black slate roof of Szpital Wolski, a distant building collapsed in
 #### The Siding at Małkinia
 
 *Sunday, April 25, 1943*
+
+![Plate VIII](illustrations/ch08.jpg)
 
 Easter Sunday dawned pale yellow and strangely windless, and the smoke over Muranów leaned south like a sagging gray roof.
 
@@ -2282,6 +2298,8 @@ She slipped out through the shed door into the warm, ash-thick Easter dusk witho
 
 *Wednesday, May 5, 1943*
 
+![Plate IX](illustrations/ch09.jpg)
+
 Seventeen days into the burning of the ghetto, the heavy field howitzers had mostly fallen silent.
 
 Instead, every twenty or thirty minutes from behind the ruined brick wall north of Leszno came the dull, subterranean *whump* of a German demolition charge collapsing another underground bunker, followed by a brief sluggish plume of gray lime-dust lifting above the dead blackened chimneys of Muranów. The broad pale-green leaves of the chestnut tree outside Szpital Wolski hung dulled to flat slate-gray beneath a permanent crust of oily soot. Whenever the May breeze shifted south, the whole surgical corridor tasted faintly of scorched plaster and wet charcoal.
@@ -2531,6 +2549,8 @@ And kneeling there on the cold linoleum clutching the only piece of her old life
 #### Blackout
 
 *Wednesday–Sunday, May 12–16, 1943*
+
+![Plate X](illustrations/ch10.jpg)
 
 Major Feldmann’s ambulance transfer log held on Friday morning.
 
@@ -2802,6 +2822,8 @@ Sylwia stood very still beneath the dusty chestnut leaves, feeling a cold, tremb
 
 *Friday, June 4, 1943*
 
+![Plate XI](illustrations/ch11.jpg)
+
 June brought flies, blistering heat, and the strange, flat silence of a city missing its northern jaw.
 
 Three weeks after the Great Synagogue fell into limestone dust on Tłomackie, the smoke over Muranów had finally died down to an occasional lazy thread twisting off a blackened cellar beam. Yet whenever the afternoon wind blew warm from the north across Szpital Wolski’s propped-open windows—there was no wire screen mesh left anywhere in Warsaw—it still carried the dry, gritty smell of scorched lime, damp plaster, and dead timber. Fat bluebottle flies drifted in from the courtyard midden and orbited lazily around the glass shade of the Scialytic lamp in Theater One.
@@ -3054,6 +3076,8 @@ She didn’t stay to hear the end of the sentence. She whipped the deadbolt open
 
 *Wednesday, July 14, 1943*
 
+![Plate XII](illustrations/ch12.jpg)
+
 July turned Warsaw into a brick kiln.
 
 For six straight days no rain had fallen. The pitch between the cobblestones along ulica Wolska softened into shiny black blisters that stuck to wooden shoe soles; every gutter baked in the glare, giving off a thick, sour stew of horse dung, rotting cabbage outer leaves, and warm lime dust blowing steadily southward across the ruined, silent expanse of the former ghetto. Flies crawled thickly over the oilcloth screens of the men’s surgical ward despite three bowls of vinegar Halina had set on the sills.
@@ -3304,6 +3328,8 @@ Her thumb brushed lightly over the smooth brass key still resting warm inside he
 
 *Saturday, July 17, 1943*
 
+![Plate XIII](illustrations/ch13.jpg)
+
 At five fifteen on Saturday morning, the sky above Warsaw was already pale, brassy, and breathless, the heat of the previous day refusing to lift even before sunrise.
 
 Inside the darkened rear wash-alcove behind Isolation Annex Three, Sylwia pinned the last corner of a faded slate-blue peasant cotton kerchief tightly across Hanna Rosner’s forehead, tucking every loose strand of dark hair safely inside the fold. She pinched a tiny dab of watered beet juice off a saucer and rubbed it briskly into both of Hanna’s hollow, chalk-white cheeks until the cellar pallor softened into the dull flushed fatigue of a weary municipal clerk. Hanna wore a freshly ironed, slightly oversized white cotton nurse’s apron over a plain gray skirt, sensible scuffed laced shoes, and held a small cracked brown cardboard suitcase upright between her knees.
@@ -3513,6 +3539,8 @@ She climbed into the front seat beside him, shut the steel door against the risi
 #### After Curfew
 
 *Saturday–Sunday, July 17–18, 1943*
+
+![Plate XIV](illustrations/ch14.jpg)
 
 The storm broke three kilometers east of Praga like a hammered iron plate splitting down the middle.
 
@@ -3746,6 +3774,8 @@ Sylwia nodded once, slipped out through the door, and walked quickly down the da
 
 *Saturday, August 21, 1943*
 
+![Plate XV](illustrations/ch15.jpg)
+
 Five weeks after the July thunderstorm, the summer heat sat over Warsaw like a hot flatiron pressed straight onto dried linen.
 
 Along the courtyard fence of Szpital Wolski, the narrow strips of grass had bleached to brittle straw. Dust coated the broad dark leaves of the chestnut tree, dulling them brown at the curled edges. In the airless afternoon heat, the old third-floor north wing stood stripped and scrubbed stark white: on Monday morning, July nineteenth, Dr. Erwin Loos had marched triumphantly upstairs with his civil registration clerk, cracked *Scharführer* Krug’s gray wax seal, and found four naked ticking mattresses plus Dr. Zaręba’s neat stamped discharge note stating that *Barbara Nowak* had departed for municipal convalescent care on the morning of the seventeenth. Loos had turned purple, grumbled about sloppy Polish record-keeping, and promptly turned Annex Three into an overflow dysentery ward for *Ostbahn* clerks.
@@ -3964,6 +3994,8 @@ Softly, out of the dark summer sky beyond ulica Towarowa, a distant freight loco
 
 *Thursday–Friday, October 21–22, 1943*
 
+![Plate XVI](illustrations/ch16.jpg)
+
 By the third week of October, autumn had stripped the chestnut tree inside Szpital Wolski’s courtyard down to bare black iron ribs, and a new color had begun appearing on every wet brick corner in Warsaw.
 
 Rose pink.
@@ -4147,6 +4179,8 @@ Sylwia stood alone beneath the bare, humming yellow bulb, pressing the coarse gr
 #### Before the Frost
 
 *Tuesday–Thursday, November 9–11, 1943*
+
+![Plate XVII](illustrations/ch17.jpg)
 
 Eighteen days passed between the morning the black Mercedes swallowed Antoni Zaręba and the morning the sleet began to stick to the mortar.
 
@@ -4370,6 +4404,8 @@ Ludwig let out one long, slow, trembling breath against her forehead—and held 
 
 *Friday, November 12, 1943*
 
+![Plate XVIII](illustrations/ch18.jpg)
+
 Sylwia woke at half past five to the flat, empty silence of a freezing room and the faint fading warmth of a hollow pressed beside her shoulder.
 
 She lay still for five slow seconds in the pitch dark, letting her bare fingers drift sideways across the crumpled coarse linen sheet beneath the two patched quilts. The wool on the left side of the narrow iron bed was barely tepid—he must have slipped out around four to clear the last morning patrol and scale the Towarowa freight fence back into his *Transportkommandantur* flat before daylight. The pillow beside hers still smelled faintly of wet charcoal wool, sharp German lye soap, and the quiet salt of his skin.
@@ -4555,6 +4591,8 @@ Beside her in the mud, Dr. Piotr Rawicz shifted slightly, braced the cold wire s
 #### Without Clamps
 
 *Friday, November 12, 1943 — 22:40*
+
+![Plate XIX](illustrations/ch19.jpg)
 
 The locomotive came out of the west like an iron beast breathing sparks.
 
@@ -4772,6 +4810,8 @@ Piotr shoved her headlong down beneath the clipped barbed wire into the pitch-bl
 #### A Clean Margin
 
 *November 13 – Friday, December 24, 1943*
+
+![Plate XX](illustrations/ch20.jpg)
 
 Before she was allowed to break, she had to tie off a boy’s artery.
 

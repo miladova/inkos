@@ -10,6 +10,8 @@
 
 *Friday, June 4, 1943*
 
+![Plate XI](../illustrations/ch11.jpg)
+
 June brought flies, blistering heat, and the strange, flat silence of a city missing its northern jaw.
 
 Three weeks after the Great Synagogue fell into limestone dust on Tłomackie, the smoke over Muranów had finally died down to an occasional lazy thread twisting off a blackened cellar beam. Yet whenever the afternoon wind blew warm from the north across Szpital Wolski’s propped-open windows—there was no wire screen mesh left anywhere in Warsaw—it still carried the dry, gritty smell of scorched lime, damp plaster, and dead timber. Fat bluebottle flies drifted in from the courtyard midden and orbited lazily around the glass shade of the Scialytic lamp in Theater One.

@@ -10,6 +10,8 @@
 
 *Thursday, April 8, 1943*
 
+![Plate VI](../illustrations/ch06.jpg)
+
 By the second week of April, the chestnut tree inside the courtyard of Szpital Wolski had pushed out a row of sticky pale-green buds, though the wind blowing off ulica Wolska still tasted of wet lime and cold coal smoke.
 
 In Bed Twelve of the men’s surgical ward, Tomek Wróbel—fourteen years old, thin as a peeled willow switch, brought in four nights ago with a gangrenous appendix that had already burst into his pelvis—was sitting upright against a sagging straw pillow trying to eat watery semolina with a bent tin spoon. His chart showed thirty-seven point two. Forty-eight hours earlier he had been delirious at forty point five, belly tight as a drumhead, staring at the ceiling while his mother wept quietly against the radiator.

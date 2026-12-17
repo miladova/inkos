@@ -4,6 +4,8 @@
 
 *Saturday–Sunday, July 17–18, 1943*
 
+![Plate XIV](../illustrations/ch14.jpg)
+
 The storm broke three kilometers east of Praga like a hammered iron plate splitting down the middle.
 
 Within thirty seconds the bright brassy July heat vanished beneath a roaring, vertical wall of warm black rain. The Opel’s narrow single windshield wiper thrashed back and forth furiously, barely clearing a weeping gray fan of asphalt between jagged white forks of lightning that snapped across the sky above the Vistula spires. At the Grochów toll barrier, the *Feldgendarmerie* sentry didn’t even leave his dripping wooden box—only squinted through the streaked glass at the *Wehrmacht* plate, waved a wet rubber-gloved hand, and let the striped pole crank upward.

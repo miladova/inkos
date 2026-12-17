@@ -4,6 +4,8 @@
 
 *Friday, March 12, 1943*
 
+![Plate II](../illustrations/ch02.jpg)
+
 By five in the morning the sleet had thinned to a gray drizzle that smelled of wet coal clinkers and rotting lime.
 
 Sylwia climbed the north-wing stairwell slowly, carrying half a cup of lukewarm chicory coffee and the hard heel of Antoni Zaręba’s rye bread wrapped in a square of clean bandage linen. Her thighs ached from five hours planted beside Theater One’s table; the soles of her shoes still felt faintly tacky despite the basin of cold water she had stood in before washing her face. Somewhere behind the closed blackout curtains of the first-floor men’s ward, a patient was coughing in long, wet, barking strings that ended in a dry spit.

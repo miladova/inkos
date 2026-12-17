@@ -10,6 +10,8 @@
 
 *Thursday, March 11, 1943*
 
+![Plate I](../illustrations/ch01.jpg)
+
 The fourth finger of Jan Kaczmarek’s left hand hung by a shred of tendon and half a thumbnail’s width of blackened skin, and the Scialytic lamp overhead kept dropping to the color of weak tea every time the municipal generator coughed on its coal-dust ration.
 
 “Hold the wrist,” Sylwia said. “Not the palm, Halina. Press the arch and I lose the nerve.”

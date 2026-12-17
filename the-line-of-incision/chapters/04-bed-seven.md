@@ -4,6 +4,8 @@
 
 *Thursday, March 18, 1943*
 
+![Plate IV](../illustrations/ch04.jpg)
+
 By the seventh afternoon, the March wind had swung west, hauling damp river fog across Wola and turning the red bricks of Szpital Wolski black along the mortar lines.
 
 Sylwia stood inside the narrow duty room behind Theater One, squinting at the faint column of pencil numbers in her surgical notebook while a single dim bulb hummed above her head. Earlier that morning she had drawn the second third of the Mikulicz pack out of Ludwig Schoeler’s flank. It had gone easier than Sunday—less crust, only a thin stain of straw-colored serum—and his afternoon temperature had finally dropped to thirty-seven point three. The *Stabsarzt* was due back from Six August Street sometime over the weekend to check the Bülau drain and decide when to haul him out.

@@ -4,6 +4,8 @@
 
 *Wednesday, May 5, 1943*
 
+![Plate IX](../illustrations/ch09.jpg)
+
 Seventeen days into the burning of the ghetto, the heavy field howitzers had mostly fallen silent.
 
 Instead, every twenty or thirty minutes from behind the ruined brick wall north of Leszno came the dull, subterranean *whump* of a German demolition charge collapsing another underground bunker, followed by a brief sluggish plume of gray lime-dust lifting above the dead blackened chimneys of Muranów. The broad pale-green leaves of the chestnut tree outside Szpital Wolski hung dulled to flat slate-gray beneath a permanent crust of oily soot. Whenever the May breeze shifted south, the whole surgical corridor tasted faintly of scorched plaster and wet charcoal.

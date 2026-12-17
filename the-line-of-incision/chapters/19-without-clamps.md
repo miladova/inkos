@@ -4,6 +4,8 @@
 
 *Friday, November 12, 1943 — 22:40*
 
+![Plate XIX](../illustrations/ch19.jpg)
+
 The locomotive came out of the west like an iron beast breathing sparks.
 
 Its massive black boiler blotted out the sleet-whitened sky, huge steel driving wheels pounding the wet rails in a deafening, chest-rattling hammer—*ka-THUMP, ka-THUMP, ka-THUMP*—spilling pale yellow glare from its hooded headlamp across the frozen gravel while dragging eighteen dark, groaning cars behind it: two armored brake-vans, three bulbous black riveted tank-cars, and thirteen closed wooden boxcars heavy with winter uniforms and howitzer shells. As the engineer throttled down for the tight western curve of Siding Four, the cast-iron brake shoes bit steel in a long, ear-splitting shriek of blue sparks.

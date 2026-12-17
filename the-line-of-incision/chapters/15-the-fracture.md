@@ -4,6 +4,8 @@
 
 *Saturday, August 21, 1943*
 
+![Plate XV](../illustrations/ch15.jpg)
+
 Five weeks after the July thunderstorm, the summer heat sat over Warsaw like a hot flatiron pressed straight onto dried linen.
 
 Along the courtyard fence of Szpital Wolski, the narrow strips of grass had bleached to brittle straw. Dust coated the broad dark leaves of the chestnut tree, dulling them brown at the curled edges. In the airless afternoon heat, the old third-floor north wing stood stripped and scrubbed stark white: on Monday morning, July nineteenth, Dr. Erwin Loos had marched triumphantly upstairs with his civil registration clerk, cracked *Scharführer* Krug’s gray wax seal, and found four naked ticking mattresses plus Dr. Zaręba’s neat stamped discharge note stating that *Barbara Nowak* had departed for municipal convalescent care on the morning of the seventeenth. Loos had turned purple, grumbled about sloppy Polish record-keeping, and promptly turned Annex Three into an overflow dysentery ward for *Ostbahn* clerks.

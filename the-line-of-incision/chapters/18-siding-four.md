@@ -4,6 +4,8 @@
 
 *Friday, November 12, 1943*
 
+![Plate XVIII](../illustrations/ch18.jpg)
+
 Sylwia woke at half past five to the flat, empty silence of a freezing room and the faint fading warmth of a hollow pressed beside her shoulder.
 
 She lay still for five slow seconds in the pitch dark, letting her bare fingers drift sideways across the crumpled coarse linen sheet beneath the two patched quilts. The wool on the left side of the narrow iron bed was barely tepid—he must have slipped out around four to clear the last morning patrol and scale the Towarowa freight fence back into his *Transportkommandantur* flat before daylight. The pillow beside hers still smelled faintly of wet charcoal wool, sharp German lye soap, and the quiet salt of his skin.

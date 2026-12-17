@@ -4,6 +4,8 @@
 
 *Sunday, April 25, 1943*
 
+![Plate VIII](../illustrations/ch08.jpg)
+
 Easter Sunday dawned pale yellow and strangely windless, and the smoke over Muranów leaned south like a sagging gray roof.
 
 At half past ten, the bronze bells of St. Wojciech’s on ulica Wolska rang out over the wet cobbles, flat and brazen, competing against the dull intermittent thump of mortar shells falling six blocks north. Women filed slowly out of the dark stone church porch wearing brushed, carefully mended prewar wool hats and faded navy coats, cradling tiny wicker baskets covered with yellowed embroidered napkins—a heel of coarse rye bread, a single gray-shelled boiled egg, three grains of salt, and a sprig of wilted boxwood. Soft flakes of black ash settled gently across their felt brims and stuck to the damp linen. Nobody brushed them off anymore; if you brushed once, you would spend the whole walk home waving your hand like a madwoman.

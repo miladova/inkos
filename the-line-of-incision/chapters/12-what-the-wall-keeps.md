@@ -4,6 +4,8 @@
 
 *Wednesday, July 14, 1943*
 
+![Plate XII](../illustrations/ch12.jpg)
+
 July turned Warsaw into a brick kiln.
 
 For six straight days no rain had fallen. The pitch between the cobblestones along ulica Wolska softened into shiny black blisters that stuck to wooden shoe soles; every gutter baked in the glare, giving off a thick, sour stew of horse dung, rotting cabbage outer leaves, and warm lime dust blowing steadily southward across the ruined, silent expanse of the former ghetto. Flies crawled thickly over the oilcloth screens of the men’s surgical ward despite three bowls of vinegar Halina had set on the sills.

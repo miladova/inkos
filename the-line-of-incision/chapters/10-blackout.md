@@ -4,6 +4,8 @@
 
 *Wednesday–Sunday, May 12–16, 1943*
 
+![Plate X](../illustrations/ch10.jpg)
+
 Major Feldmann’s ambulance transfer log held on Friday morning.
 
 The *SS-Sturmbannführer* medical officer arrived at ten o’clock sweating beneath a heavy yellow rubber apron, peered strictly through the frosted upper transom of Isolation Annex Three while clutching a wad of camphor-soaked cotton to his nose, glanced at the crimson *Heeres-Sanitätsinspektion* sheet stating that both switching-yard laborers had expired overnight and been hauled away to the Bródno quicklime pit at four in the morning, and signed a brisk fourteen-day continuation of the quarantine seal without once asking to turn the key or inspect *Barbara Nowak*’s *Kennkarte*.

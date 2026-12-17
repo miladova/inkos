@@ -4,6 +4,8 @@
 
 *Saturday, July 17, 1943*
 
+![Plate XIII](../illustrations/ch13.jpg)
+
 At five fifteen on Saturday morning, the sky above Warsaw was already pale, brassy, and breathless, the heat of the previous day refusing to lift even before sunrise.
 
 Inside the darkened rear wash-alcove behind Isolation Annex Three, Sylwia pinned the last corner of a faded slate-blue peasant cotton kerchief tightly across Hanna Rosner’s forehead, tucking every loose strand of dark hair safely inside the fold. She pinched a tiny dab of watered beet juice off a saucer and rubbed it briskly into both of Hanna’s hollow, chalk-white cheeks until the cellar pallor softened into the dull flushed fatigue of a weary municipal clerk. Hanna wore a freshly ironed, slightly oversized white cotton nurse’s apron over a plain gray skirt, sensible scuffed laced shoes, and held a small cracked brown cardboard suitcase upright between her knees.

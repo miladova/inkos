@@ -4,6 +4,8 @@
 
 *Friday, March 26, 1943*
 
+![Plate V](../illustrations/ch05.jpg)
+
 At five in the morning, the courtyard behind the boiler house smelled of wet coke, damp bleach, and the sour scorched steam of fifty boiled sheets.
 
 Sylwia stood inside the narrow coal shed holding a shielded pocket lamp angled toward the floor while Jurek Zieliński pulled a threadbare railwayman’s wool jacket slowly over his left shoulder. He was thinner and paler than he had been on March eleventh—six nights spent crouched beneath the low rafters above Staszek’s boiler room, ever since they had forged his discharge paper *against medical advice* the morning after *Scharführer* Krug’s visit, had bleached the last of the winter wind out of his cheeks. Still, when he rotated his shoulder half an inch to button the frayed lapel, he barely winced.
